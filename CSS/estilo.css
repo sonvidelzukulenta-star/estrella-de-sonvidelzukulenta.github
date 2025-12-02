@@ -1,0 +1,77 @@
+
+body{background:url(../imagen/6.jpg);
+background-size: cover;
+background-repeat: repeat-y;
+height: 100vh;
+margin:0;}
+
+ .main, footer {width:90%; max-width:1000px;margin:auto;}
+
+.titulo{Color:aqua;
+font-size:30px;
+text-align: center;}
+
+.titulo{color:white;
+width:100%;
+text-decoration:none;
+font-family:"arial";
+margin:0px 0px;
+display:inline-block;
+background:white;
+color:black;}
+
+.menu{color:white;
+width:100%;
+font-size:20px;
+text-decoration:none;
+font-family:"arial";
+margin:0px 0px;
+display:inline-block;
+background:black;
+color:#fff;}
+
+.menu li{display:inline-block;
+background:000;}
+
+.menu li a{padding:25px 120px;
+display:inline-block;
+color:white;}
+
+
+.menu li a:hover {background:aqua;
+color:white;}
+
+form{width:25%;border:1px solid #ccc;
+margin:20px;padding:20px;}
+
+label{font-size:12px;display:block;width:100%}
+
+input,textarea {margin-bottom:20px;padding:10px;box-sizing:border-box;border:1px solid #ccc;}
+
+input:focus{border:1px solid #1668C4;}
+
+
+input[type="submit"]:hover{background:1668C4;}
+
+.main article{width:68.5%;
+	font-size: 20px;
+	text-align: center;
+	float:left;
+	margin-right: 1.5%;}
+
+	.main .articles article {padding: 20px;background:white;
+		margin-bottom:20px;}
+
+
+aside{width:30%;
+	font-size: 20px;
+	background:aqua;
+	float:left;
+text-align: center;padding:20px;
+}
+
+footer{background:black;
+	color:white;
+	clear:both;
+padding:10px 0px;
+text-align: center;}
